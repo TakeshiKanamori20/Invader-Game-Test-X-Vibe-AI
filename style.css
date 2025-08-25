@@ -1,0 +1,138 @@
+
+リセットと基本設定 */
+{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Arial', sans-serif;
+  background: linear-gradient(to bottom, #1a1a2e, #16213e);
+  color: #fff;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+header {
+  text-align: center;
+  padding: 20px;
+  background: rgba(0, 0, 0, 0.7);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+}
+
+header h1 {
+  font-size: 2.5rem;
+  text-shadow: 0 0 10px #00eeff;
+  letter-spacing: 2px;
+}
+
+main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+}
+
+.game-info {
+  display: flex;
+  justify-content: space-between;
+  width: 800px;
+  margin-bottom: 20px;
+  font-size: 1.2rem;
+  background: rgba(0, 0, 0, 0.5);
+  padding: 10px 20px;
+  border-radius: 10px;
+}
+
+.game-container {
+  border: 3px solid #00eeff;
+  border-radius: 10px;
+  box-shadow: 0 0 20px rgba(0, 238, 255, 0.5);
+  overflow: hidden;
+  background: #000;
+}
+
+#gameCanvas {
+  display: block;
+}
+
+.controls {
+  margin: 20px 0;
+  display: flex;
+  gap: 20px;
+}
+
+button {
+  background: linear-gradient(to bottom, #00eeff, #0077ff);
+  color: #000;
+  border: none;
+  padding: 12px 25px;
+  font-size: 1.1rem;
+  border-radius: 30px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 15px rgba(0, 238, 255, 0.6);
+}
+
+button:active {
+  transform: translateY(1px);
+}
+
+.instructions {
+  background: rgba(0, 0, 0, 0.5);
+  padding: 20px;
+  border-radius: 10px;
+  width: 800px;
+  text-align: center;
+  margin-top: 20px;
+}
+
+.instructions h2 {
+  margin-bottom: 10px;
+  color: #00eeff;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background: rgba(0, 0, 0, 0.7);
+  margin-top: auto;
+}
+
+/* レスポンシブ対応 */
+@media (max-width: 850px) {
+  .game-info, .instructions {
+    width: 95%;
+  }
+  
+  #gameCanvas {
+    width: 100%;
+    max-width: 800px;
+  }
+  
+  header h1 {
+    font-size: 2rem;
+  }
+}
+
+@media (max-width: 500px) {
+  .controls {
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+  .game-info {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+}

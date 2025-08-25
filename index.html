@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>インベーダーゲーム</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>インベーダーゲーム</h1>
+  </header>
+  
+  <main>
+    <div class="game-info">
+      <div class="score">スコア: <span id="score">0</span></div>
+      <div class="lives">ライフ: <span id="lives">3</span></div>
+    </div>
+    
+    <div class="game-container">
+      <canvas id="gameCanvas" width="800" height="600"></canvas>
+    </div>
+    
+    <div class="controls">
+      <button id="startButton">ゲーム開始</button>
+      <button id="resetButton">リセット</button>
+    </div>
+    
+    <div class="instructions">
+      <h2>操作方法</h2>
+      <p>← → キーで移動、スペースキーで弾を発射</p>
+    </div>
+  </main>
+  
+  <footer>
+    <p>© 2023 インベーダーゲーム</p>
+  </footer>
+  
+  <script src="script.js"></script>
+</body>
+</html>
